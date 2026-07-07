@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { background: #0B1020; color: #E5E7EB; }
+input, textarea, select { background: #0F172A; border: 1px solid #25304A; border-radius: 12px; padding: 10px 12px; color: #E5E7EB; }
+button { border-radius: 12px; }
